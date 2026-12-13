@@ -10,3 +10,4 @@ version: "1.0.0"
 date-released: "2026-12-13"
 license: Apache-2.0
 url: "https://huggingface.co/spaces/alexandergreek/UpScale-LeaderBench"
+repository-code: "https://github.com/alexandergreek1/UpScale-LeaderBench"

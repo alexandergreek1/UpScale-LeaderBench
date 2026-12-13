@@ -10,7 +10,7 @@ Built from an explicit allowlist. Anything not listed here is not part of the re
 | `.gitattributes` | 70 | `c6a4fad0581311df49219d12f630436a96d8e5ee9a6750776ee8f196e531a502` |
 | `.gitignore` | 219 | `0e7251d93a5121da895953b9d67cdd49e498baf7e117bb84d4600c71a69b4ed0` |
 | `adapters/nvidia_worker.py` | 9433 | `eca840ceac9e822441f52be367393ff18168dba5d44f8fe3cda061283ffdef38` |
-| `CITATION.cff` | 453 | `c053d52ec9a6c69d92b6d99537df68ff2ffa2213a284e27b7bbf6628ccad1e50` |
+| `CITATION.cff` | 527 | `5c598891bf22e205f15c21ef2f4ef866aea30ee41ee256ced36076339b3bba72` |
 | `CONTRIBUTING.md` | 599 | `1343bb6f4e6f254d29ad35c120d7d934b2745fd525269528e2ba2be9abafc3f8` |
 | `docs/SCORING_HISTORY.md` | 4303 | `39f114b7c819fda433049b42a9c848a3b040efcd268f3d4bdf1d9c42e1e50a6a` |
 | `docs/source_hashes.json` | 5992 | `e6e24f54d4ba91224132bbb7a0c7f8135b3577118f952ba5e9cb7be1aae7a984` |
@@ -73,8 +73,8 @@ Built from an explicit allowlist. Anything not listed here is not part of the re
 | `data/unofficial_pilot_runs.csv` | 1478 | `4a017c6c9fb8365d69475c5b1ad6fb99d6bc165440d5603fe1114ed2b2fa3af1` |
 | `index.html` | 15106 | `eff6de3ac5fc0c425379f8201164e3645d1ad0650b7d5168d6ad50d6f578a050` |
 | `LICENSE` | 10142 | `09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b` |
-| `README.md` | 1043 | `6913812ba8663c41fc0a1e8e8c14af50d39b6ab3e97a1efde6cb57f8ddc8756e` |
-| `site.js` | 104 | `c1ae0d835eaf10101928acf4a0157d3ac8ddd7557180720ef49a18b7159ca6b1` |
+| `README.md` | 1121 | `d86d217b331f46436696ff0377dbc526960d6184b59c675bb4d115a16e60566f` |
+| `site.js` | 79 | `cf7f49c889c4191a4c83442627493493df4d84b83c06036bf04ec0b1bcf12c53` |
 | `style.css` | 10931 | `c359427aab17bfd820a09274e9b338399dec714e0df11a3c310b6a28e0b7d8b8` |
 
 ## Deliberately not published
