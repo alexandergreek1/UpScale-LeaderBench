@@ -1,0 +1,146 @@
+{
+  "baseline-r1": {
+    "before": {
+      "total": null,
+      "quality": 87.9,
+      "faults": []
+    },
+    "after": {
+      "total": null,
+      "quality": 87.9,
+      "faults": []
+    },
+    "v1_total": null
+  },
+  "dsv4pro-r1": {
+    "before": {
+      "total": 90.3,
+      "quality": 94.3,
+      "faults": [
+        "fixed",
+        "fixed"
+      ]
+    },
+    "after": {
+      "total": 90.3,
+      "quality": 94.3,
+      "faults": [
+        "fixed",
+        "fixed"
+      ]
+    },
+    "v1_total": 90.3
+  },
+  "fable52-r1": {
+    "before": {
+      "total": 97.5,
+      "quality": 96.2,
+      "faults": [
+        "fixed",
+        "fixed"
+      ]
+    },
+    "after": {
+      "total": 97.5,
+      "quality": 96.2,
+      "faults": [
+        "fixed",
+        "fixed"
+      ]
+    },
+    "v1_total": 97.5
+  },
+  "nemoultra-r1": {
+    "before": {
+      "total": 0.0,
+      "quality": 0.0,
+      "faults": [
+        "missed"
+      ]
+    },
+    "after": {
+      "total": 0.0,
+      "quality": 0.0,
+      "faults": [
+        "missed"
+      ]
+    },
+    "v1_total": 24.2
+  },
+  "opus55-r1": {
+    "before": {
+      "total": 92.2,
+      "quality": 93.2,
+      "faults": [
+        "fixed",
+        "fixed"
+      ]
+    },
+    "after": {
+      "total": 92.2,
+      "quality": 93.2,
+      "faults": [
+        "fixed",
+        "fixed"
+      ]
+    },
+    "v1_total": 92.2
+  },
+  "opus55-r2": {
+    "before": {
+      "total": 87.3,
+      "quality": 94.0,
+      "faults": [
+        "fixed",
+        "missed"
+      ]
+    },
+    "after": {
+      "total": 94.8,
+      "quality": 94.0,
+      "faults": [
+        "fixed",
+        "fixed"
+      ]
+    },
+    "v1_total": 94.8
+  },
+  "pilot-nemoultra-2": {
+    "before": {
+      "total": 0.7,
+      "quality": 1.0,
+      "faults": [
+        "missed",
+        "missed"
+      ]
+    },
+    "after": {
+      "total": 0.7,
+      "quality": 1.0,
+      "faults": [
+        "missed",
+        "missed"
+      ]
+    },
+    "v1_total": 39.4
+  },
+  "sonnet55-r1": {
+    "before": {
+      "total": 87.5,
+      "quality": 89.2,
+      "faults": [
+        "fixed",
+        "fixed"
+      ]
+    },
+    "after": {
+      "total": 87.5,
+      "quality": 89.2,
+      "faults": [
+        "fixed",
+        "fixed"
+      ]
+    },
+    "v1_total": 87.4
+  }
+}

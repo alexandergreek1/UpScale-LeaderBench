@@ -1,0 +1,22 @@
+{
+  "frozen_at": "2026-12-13T03:11:03Z",
+  "files": {
+    "task/SPEC.md": "e4648379fd21d4d8971cf1be01a72c86d53b85e3ba3eddae84a5c1f8ff42baeb",
+    "task/LITE_SYSTEM.md": "011c767baefd826753517b225a87197db8d33f643800f1f7cafb66b3c573b4c5",
+    "task/SOLO_SYSTEM.md": "1a083678ab9abf050b5166b7e4afa8e3a4c7b71bf4fa99f276f352af777fbc9a",
+    "task/BRIEF.md": "cb9370ebd4f4d757f5e1ccea6e739c8649c0864624934562b14133af6715531a",
+    "harness/managers.json": "83d7ac52c095424f106030793d9bfd9cc93470d3c80b47a2bd65336b89534f5e",
+    "harness/rates.json": "bffdadb6cf5a1610dc287805615748346c0c53d8dd38fc27a46eb65a2bfbcf10",
+    "harness/providers.py": "cb1002b394d18ba99fe0153eb66595e623e25cc6d645157d97fa4d4c168fc7e0",
+    "_hidden/CHANGE_REQUEST.md": "afa84cc4ef595c4ea43825e972c6cf258611e965ca20f7aa13644466c294e399",
+    "harness/config.json": "8e8db81f2fe76fe4cb776e374381fe4f6e0ab94ac02e178d63c656892c10762c",
+    "harness/grade.py": "fe5cf25300ceb48735479534b84ca8c4b0188dfa349c85fd49610bcac3a085d4",
+    "harness/writer.py": "2057b73ec7f9c812e770980d581f1a368d502af1cf4e498d1dbe3fcdf07e59dd",
+    "harness/benchlib.py": "89a64c0491035b78cdb519d024d21f58898adf458fb3c8ae08000537d3569c89",
+    "harness/submit.py": "809d0f0a8db97530f91de9a224cc5bacd9d09ecddb024d53250c8a016d66bb52",
+    "harness/lite.py": "d497a841c6733e1542978d36cd8a5a014490f1c248e5af5199d9d7e5dc016005",
+    "task/tests_visible/test_visible.py": "0549cef8fa985b85f1bea0df4e4d5705c73182f14257c4f9ad01c58c1b5f3593",
+    "_hidden/tests/test_hidden_v1.py": "1d50b16af040d8931ecad93ca669cfeb25bcb2f1e0acaf73ad0f2dd81a6c5d55",
+    "_hidden/tests/test_hidden_v2.py": "2fa3a1e3a747e0359cfd71e7c84ebff549cb71e0b61c7a8097c9328a7975e318"
+  }
+}

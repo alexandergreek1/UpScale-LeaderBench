@@ -1,0 +1,2 @@
+# keep bytes identical so the published SHA-256 hashes verify
+* -text

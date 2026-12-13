@@ -1,0 +1,152 @@
+[
+ {
+  "file": "harness/lite.py",
+  "original_sha256": "d497a841c6733e1542978d36cd8a5a014490f1c248e5af5199d9d7e5dc016005",
+  "published_sha256": "d497a841c6733e1542978d36cd8a5a014490f1c248e5af5199d9d7e5dc016005",
+  "modified": false
+ },
+ {
+  "file": "harness/providers.py",
+  "original_sha256": "cb1002b394d18ba99fe0153eb66595e623e25cc6d645157d97fa4d4c168fc7e0",
+  "published_sha256": "c351593af09a335678a91eb71b3751f52eece1fcee5d4251bced526c1c30bab0",
+  "modified": true
+ },
+ {
+  "file": "harness/writer.py",
+  "original_sha256": "2057b73ec7f9c812e770980d581f1a368d502af1cf4e498d1dbe3fcdf07e59dd",
+  "published_sha256": "2057b73ec7f9c812e770980d581f1a368d502af1cf4e498d1dbe3fcdf07e59dd",
+  "modified": false
+ },
+ {
+  "file": "harness/submit.py",
+  "original_sha256": "809d0f0a8db97530f91de9a224cc5bacd9d09ecddb024d53250c8a016d66bb52",
+  "published_sha256": "809d0f0a8db97530f91de9a224cc5bacd9d09ecddb024d53250c8a016d66bb52",
+  "modified": false
+ },
+ {
+  "file": "harness/new_run.py",
+  "original_sha256": "853aafd7aa534417eb9b8f6f95d422f2804d4b96dde5381ff5de7280dafe0344",
+  "published_sha256": "c13b2593036e067af1bfd0514e7a91caa3ffed1f796194a8b9d69d6a10158189",
+  "modified": true
+ },
+ {
+  "file": "harness/grade.py",
+  "original_sha256": "fe5cf25300ceb48735479534b84ca8c4b0188dfa349c85fd49610bcac3a085d4",
+  "published_sha256": "fe5cf25300ceb48735479534b84ca8c4b0188dfa349c85fd49610bcac3a085d4",
+  "modified": false
+ },
+ {
+  "file": "harness/grade_v2.py",
+  "original_sha256": "32fddccfe67362a42f2eef68cbbf1352d62c8f45690b3c656223394673d8d4ca",
+  "published_sha256": "32fddccfe67362a42f2eef68cbbf1352d62c8f45690b3c656223394673d8d4ca",
+  "modified": false
+ },
+ {
+  "file": "harness/benchlib.py",
+  "original_sha256": "89a64c0491035b78cdb519d024d21f58898adf458fb3c8ae08000537d3569c89",
+  "published_sha256": "89a64c0491035b78cdb519d024d21f58898adf458fb3c8ae08000537d3569c89",
+  "modified": false
+ },
+ {
+  "file": "harness/championship.py",
+  "original_sha256": "8bedcde579c073173ed4ca468976d50bc202a2893d74be30808f7a5b8d09e0d4",
+  "published_sha256": "8bedcde579c073173ed4ca468976d50bc202a2893d74be30808f7a5b8d09e0d4",
+  "modified": false
+ },
+ {
+  "file": "harness/freeze.py",
+  "original_sha256": "78ded7fc3fc9e4af2abbb28673193c2fbbffbe0271dae29cb35b72f1cc875aaf",
+  "published_sha256": "78ded7fc3fc9e4af2abbb28673193c2fbbffbe0271dae29cb35b72f1cc875aaf",
+  "modified": false
+ },
+ {
+  "file": "harness/config.json",
+  "original_sha256": "8e8db81f2fe76fe4cb776e374381fe4f6e0ab94ac02e178d63c656892c10762c",
+  "published_sha256": "47073361fd008d90849d1f642bf2f7e1e71dc96f2d97be4f8d60daba5fc86969",
+  "modified": true
+ },
+ {
+  "file": "harness/managers.json",
+  "original_sha256": "83d7ac52c095424f106030793d9bfd9cc93470d3c80b47a2bd65336b89534f5e",
+  "published_sha256": "aa6adf5791aa3009ad392cc06d3c7a810b1996e5ea09025695126d593de35a94",
+  "modified": true
+ },
+ {
+  "file": "harness/rates.json",
+  "original_sha256": "bffdadb6cf5a1610dc287805615748346c0c53d8dd38fc27a46eb65a2bfbcf10",
+  "published_sha256": "bffdadb6cf5a1610dc287805615748346c0c53d8dd38fc27a46eb65a2bfbcf10",
+  "modified": false
+ },
+ {
+  "file": "harness/FROZEN.json",
+  "original_sha256": "020f0fb83c2f34c8e4034f5311b2b3151c3740cc8ecf829816208f6b2d622c27",
+  "published_sha256": "020f0fb83c2f34c8e4034f5311b2b3151c3740cc8ecf829816208f6b2d622c27",
+  "modified": false
+ },
+ {
+  "file": "harness/FROZEN_V2.json",
+  "original_sha256": "ca990891618defb1df36b79439fb81e85064dd3d6659452b860c6e1c58804f34",
+  "published_sha256": "ca990891618defb1df36b79439fb81e85064dd3d6659452b860c6e1c58804f34",
+  "modified": false
+ },
+ {
+  "file": "harness/v2_revision_0450.json",
+  "original_sha256": "5f2d627c1d19e0883a9c30b63a6a4b3b67868a165bf100f79f98a2d4d1822abc",
+  "published_sha256": "5f2d627c1d19e0883a9c30b63a6a4b3b67868a165bf100f79f98a2d4d1822abc",
+  "modified": false
+ },
+ {
+  "file": "harness/test_benchlib.py",
+  "original_sha256": "327c0586e11b8eb92c0daef7495390afb8c40a35693d86c3f7bec150b53c8b94",
+  "published_sha256": "327c0586e11b8eb92c0daef7495390afb8c40a35693d86c3f7bec150b53c8b94",
+  "modified": false
+ },
+ {
+  "file": "harness/test_lite.py",
+  "original_sha256": "0021dde471f39e0b846da4bf89bab70ebd25ea8ef12ac183a8d11de994152dc8",
+  "published_sha256": "0021dde471f39e0b846da4bf89bab70ebd25ea8ef12ac183a8d11de994152dc8",
+  "modified": false
+ },
+ {
+  "file": "harness/test_providers.py",
+  "original_sha256": "be87072cb14b838684a46a01a3636997e26810366044f37a5f8eb9ee018021ad",
+  "published_sha256": "be87072cb14b838684a46a01a3636997e26810366044f37a5f8eb9ee018021ad",
+  "modified": false
+ },
+ {
+  "file": "task/SPEC.md",
+  "original_sha256": "e4648379fd21d4d8971cf1be01a72c86d53b85e3ba3eddae84a5c1f8ff42baeb",
+  "published_sha256": "e4648379fd21d4d8971cf1be01a72c86d53b85e3ba3eddae84a5c1f8ff42baeb",
+  "modified": false
+ },
+ {
+  "file": "task/BRIEF.md",
+  "original_sha256": "cb9370ebd4f4d757f5e1ccea6e739c8649c0864624934562b14133af6715531a",
+  "published_sha256": "cb9370ebd4f4d757f5e1ccea6e739c8649c0864624934562b14133af6715531a",
+  "modified": false
+ },
+ {
+  "file": "task/LITE_SYSTEM.md",
+  "original_sha256": "011c767baefd826753517b225a87197db8d33f643800f1f7cafb66b3c573b4c5",
+  "published_sha256": "011c767baefd826753517b225a87197db8d33f643800f1f7cafb66b3c573b4c5",
+  "modified": false
+ },
+ {
+  "file": "task/SOLO_SYSTEM.md",
+  "original_sha256": "1a083678ab9abf050b5166b7e4afa8e3a4c7b71bf4fa99f276f352af777fbc9a",
+  "published_sha256": "1a083678ab9abf050b5166b7e4afa8e3a4c7b71bf4fa99f276f352af777fbc9a",
+  "modified": false
+ },
+ {
+  "file": "task/SCORING_V2.md",
+  "original_sha256": "e1b1878526e3e3a2ca2e939ce28bb9e86ab2e1ec665500b29f34198c333b311b",
+  "published_sha256": "e1b1878526e3e3a2ca2e939ce28bb9e86ab2e1ec665500b29f34198c333b311b",
+  "modified": false
+ },
+ {
+  "file": "task/tests_visible/test_visible.py",
+  "original_sha256": "0549cef8fa985b85f1bea0df4e4d5705c73182f14257c4f9ad01c58c1b5f3593",
+  "published_sha256": "0549cef8fa985b85f1bea0df4e4d5705c73182f14257c4f9ad01c58c1b5f3593",
+  "modified": false
+ }
+]

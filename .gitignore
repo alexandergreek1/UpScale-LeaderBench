@@ -1,0 +1,21 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*credentials*
+# private evaluation material and run output
+_hidden/
+runs/
+logs/
+work/
+*.log
+*.jsonl
+# tooling
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+.DS_Store
+Thumbs.db

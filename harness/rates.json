@@ -1,0 +1,14 @@
+{
+  "_about": "USD per 1M tokens. Research values supplied by the user on 2026-12-13 (sources: platform.claude.com pricing, developers.openai.com/api/docs/pricing, api-docs.deepseek.com/quick_start/pricing). Not yet confirmed against real invoices. Edit here, never in code.",
+  "as_of": "2026-12-13",
+  "claude-opus-5-5":   {"in": 4.00, "out": 20.00, "cached_in": 0.20, "cache_write_5m": 5.00,  "source": "user research 2026-12-13 / Anthropic"},
+  "claude-fable-5-2":  {"in": 8.00, "out": 40.00, "cached_in": 0.20, "cache_write_5m": 10.00, "source": "user research 2026-12-13 / Anthropic"},
+  "claude-sonnet-5-5": {"in": 2.00, "out": 10.00, "cached_in": 0.10, "cache_write_5m": 2.50,  "source": "user research 2026-12-13 / Anthropic"},
+  "gpt-6.2-astra":     {"in": 8.00, "out": 40.00, "cached_in": 0.40, "source": "user research 2026-12-13 / OpenAI (unconfirmed)"},
+  "gpt-6.2-sol":       {"in": 2.00, "out": 10.00, "cached_in": 0.10, "source": "user research 2026-12-13 / OpenAI (long-context surcharge unconfirmed)"},
+  "deepseek-v4-pro":   {"in": 1.32, "out": 3.96, "cached_in": 0.044,
+                        "offpeak": {"in": 0.66, "out": 1.98, "cached_in": 0.022, "utc_start": "16:30", "utc_end": "00:30"},
+                        "source": "user research 2026-12-13 / DeepSeek (off-peak window to confirm)"},
+  "nvidia/nemotron-3-ultra-550b-a55b":      {"in": 0, "out": 0, "cached_in": 0, "source": "NVIDIA free API"},
+  "nvidia/nemotron-3.5-super-vl-120b-a12b": {"in": 0, "out": 0, "cached_in": 0, "source": "NVIDIA free API"}
+}

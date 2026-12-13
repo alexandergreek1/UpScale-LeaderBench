@@ -1,0 +1,18 @@
+{
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "max_calls": 25,
+  "mutate_calls": [
+    2,
+    4
+  ],
+  "seed": 1234,
+  "timeout": 900,
+  "worker": "/ABSOLUTE/PATH/TO/REPO/adapters/nvidia_worker.py",
+  "work_root": "/ABSOLUTE/PATH/TO/REPO",
+  "work_subdir": "work/runs",
+  "hand_line_budget": 20,
+  "writer_thinking": "high",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "lite_allow_edit": false
+}
